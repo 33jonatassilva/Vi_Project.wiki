@@ -1,7 +1,7 @@
-# Circular Doubly Linked List Text Editor
+# Circular Linked List Text Editor
 
 ## Description
-This Java program implements a text editor with basic functionalities using a circular doubly linked list data structure. Users can perform various operations on a text file loaded into memory, such as editing, copying, cutting, pasting, and searching.
+This Java program implements a text editor with basic functionalities using a circular linked list data structure. Users can perform various operations on a text file loaded into memory, such as editing, copying, cutting, pasting, and searching.
 
 ## Commands Implemented
 
