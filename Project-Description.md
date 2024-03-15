@@ -53,6 +53,5 @@ This Java program implements a text editor with basic functionalities using a ci
 16. **Display Help**: `:help`
     - Displays a list of available commands with descriptions.
 
-## Example Usage of Circular Doubly Linked List
 
 
